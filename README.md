@@ -61,5 +61,5 @@ The project was developed and executed using Google Colab.
 This project is developed for educational and data analytics purposes only. It is not a medical diagnostic system.
 
 ## Author
-Titisha Doyel  
+Titisha Doyel S
 B.Tech – Artificial Intelligence and Data Science
